@@ -1,0 +1,16 @@
+ version: '3.8'
+ 
+ services:
+   bot:
+     build: .
+     container_name: lol-discord-bot
+     restart: unless-stopped
+     working_dir: /app
+     volumes:
+       - ./bot:/app
+       - ./data:/app/data
+     environment:
+       - PYTHONUNBUFFERED=1
+     env_file:
+       - .env
+ 

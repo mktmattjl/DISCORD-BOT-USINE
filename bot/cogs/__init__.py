@@ -1,0 +1,2 @@
+ # Make cogs a package
+ 
